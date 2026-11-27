@@ -1,0 +1,13 @@
+.build/
+build/
+.swiftpm/
+.DS_Store
+*.app/
+xcuserdata/
+*.xcuserstate
+.env
+.env.*
+*.db
+*.db-wal
+*.db-shm
+*.jsonl
